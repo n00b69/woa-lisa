@@ -4,8 +4,8 @@
 
 # Project status
 
-- Current **Driver** version: v2606.08
-- Current **UEFI** version: v2606.08
+- Current **Driver** version: v2606.12
+- Current **UEFI** version: v2606.12
 
 
 # Simple status
@@ -14,7 +14,7 @@
 |------------------------|-------------------------------------------------|----------------|
 | 🔊 Audio               |                                                 | ✅            |
 | 🔋 Battery             |                                                 | ✅            |
-| 🎆 GPU                 | Experimental. There will be some artifacts when navigating through menus, and the device may occasionally reboot                                                | ✅            |
+| 🎆 GPU                 |                                                 | ✅            |
 | 👆 Touch               | 10-point Multi-touch                                                | ✅            |
 | 🪵 USB                 |                                                 | ✅            |
 | 🔌 Charging              |                                           | ✅            |
@@ -39,7 +39,7 @@
 | Feature                | Notes                                       | Status         |
 |------------------------|---------------------------------------------|----------------|
 | 🔉 Bottom speaker       |                                             | ✅            |
-| 🔉 Top speaker    |                                             | ✅            |
+| 🔉 Top speaker          |                                             | ✅            |
 | 🎙️ Internal top mic    |                                             | ❌            |
 | 🎙️ Internal bottom mic |                                             | ❌            |
 
